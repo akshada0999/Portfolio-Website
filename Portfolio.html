@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: #d9d9d9;
+        }
+
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            
+        }
+
+        header{
+            background-color: #473e7c;
+            height: 70px;
+            color: white;
+            /* display: flex; ----put items in a row*/
+            display: flex;   
+            /* vertical centering */
+            align-items: center;
+            padding-left: 20px;
+            justify-content: space-between;
+        }
+        
+        nav h2{
+            
+        }
+
+        nav a{
+            color: white;
+            gap: 20px;
+            padding-right: 20px;
+                    
+        }
+
+        .Name{
+            padding-top: 60px;
+            
+        }
+
+        .Name h1{
+            color: #473e7c;
+
+        }
+
+        .pink{
+            color: #8a0b6b;
+        }
+
+        .Intro{
+            width: 600px;
+            
+            margin-top: 20px;
+            margin-bottom: 10px;
+
+            text-align: justify;
+            overflow-y: auto;
+        }
+
+        .Contact{
+            display: flex;
+        
+            gap: 30px;
+            margin-top: 0px;
+        }
+
+        .Button{
+            display: flex;
+            gap: 220px;
+            
+            margin-top: 40px;
+        }
+
+        button{
+            height: 40px;
+            width: 150px;
+            border-radius: 8px;
+            color: white;
+            background-color: #473e7c;
+            font-size: large;
+        }
+
+        button:hover{
+            background-color: #322c57;
+            cursor: pointer;
+        }
+
+        .Circle img{
+            background-color: rgb(37, 33, 33);
+            border-radius: 50%;
+            height: 400px;
+            width: 400px;
+            object-fit: cover;
+            object-position: top;
+
+        }
+
+    </style>
+
+    <script>
+        function downloadCV(){
+            alert("CV Downloaded!!")
+        }
+    </script>
+</head>
+<body>
+    
+        <header>
+            <h2>Akshada Mahapure</h2>
+                <nav>
+                    <a href="">About</a>
+                    <a href="">Education</a>
+                    <a href="">Certification</a>
+                    <a href="">Skills</a>
+                </nav>
+        </header>
+
+    <div class="container">
+        <div class="Text">
+            <div class="Name">
+                <h1>Hi! I'm Akshada Mahapure</h1>
+                <h2>And I'm <span class="pink">Full Stack Developer</span></h2>
+            </div>
+
+            <div class="Intro">
+                <p>I am Akshada, a passionate Full Stack Developer specializing in building responsive 
+                    and scalable web applications. I have hands-on experience with HTML, CSS, JavaScript, and 
+                    modern frontend frameworks, along with backend development using Node.js, Express, and 
+                    database management. I enjoy turning complex problems into efficient, user-friendly solutions,
+                    and I am always learning new technologies to stay updated in the fast-paced web development world.<br><br>
+
+                    I thrive in collaborative, agile environments and have worked on several projects that demonstrate 
+                    my end-to-end development skills, including REST APIs, authentication, and deployment. 
+                    My goal is to create impactful digital experiences that combine functionality with an engaging user 
+                    interface, and I am eager to contribute my skills to innovative and challenging projects.
+            </div>
+
+            <div class="Contact">
+                <div class="Email">
+                <h2>Email:</h2>
+                <p>akshadamahapure65@gmail.com</p>
+                </div>
+
+                <div class="MobNo">
+                    <h2>Mobile No.</h2>
+                    <p>9356091529</p>
+                </div>
+            </div>
+
+            <div class="Button">
+                <div class="Download">
+                    <button onclick="downloadCV()">Download CV</button>
+                </div>
+                <div class="Hire">
+                    <button>Hire Me</button>
+                </div>
+            </div>
+        </div>
+
+         <div class="Circle">
+            <img src="my photo.jpg" alt="Portfolio img">
+        </div>
+    </div>
+
+</body>
+</html>
